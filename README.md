@@ -32,9 +32,9 @@ The application generates motion-graphics-style cinematic layouts using AI promp
 
 ## Architecture
 
-User Prompt
-→ OpenAI API
-→ AI Generated HTML
+User Prompt  
+→ OpenAI API  
+→ AI Generated HTML  
 → Live iframe Rendering
 
 ---
@@ -73,17 +73,3 @@ User Prompt
 ```bash
 npm install
 npm run dev
-
-## Screenshots
-
-### Homepage
-
-![Homepage](./public/screenshots/homepage.png)
-
-### Cinematic Preview
-
-![Preview](./public/screenshots/preview.png)
-
-### Iterative Editing
-
-![Editing](./public/screenshots/editing.png)
